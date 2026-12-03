@@ -1,204 +1,257 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=JAWAD%20SHER&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Cybersecurity%20%7C%20CTF%20Player&descAlignY=55&descSize=18"/>
+
+<h3 align="center">Full Stack Web Developer | Penetration Tester | CTF Player at THM-HTB-PICO-OTW</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jawadsh3r"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/JawadSher"><img src="https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=GitHub&logoColor=white" alt="GitHub"/></a>
+  <a href="https://medium.com/@jawadsher"><img src="https://img.shields.io/badge/-Medium-12100E?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://youtube.com/@jawad_sher"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=YouTube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID"><img src="https://img.shields.io/badge/-Discord-5865F2?style=flat-square&logo=Discord&logoColor=white" alt="Discord"/></a>
+  <a href="https://replit.com/@jawadsher04"><img src="https://img.shields.io/badge/-Replit-667881?style=flat-square&logo=Replit&logoColor=white" alt="Replit"/></a>
+  <a href="https://www.fiverr.com/jawadsh3r?public_mode=true"><img src="https://img.shields.io/badge/-Fiverr-1DBF73?style=flat-square&logo=Fiverr&logoColor=white" alt="Fiverr"/></a>
+  <a href="https://www.upwork.com/freelancers/~01bec04f10ad4f0f13?viewMode=1"><img src="https://img.shields.io/badge/-Upwork-6FDA44?style=flat-square&logo=Upwork&logoColor=white" alt="Upwork"/></a>
+  <a href="mailto:jawadsher05@gmail.com"><img src="https://img.shields.io/badge/-Hire%20Me-EA4335?style=flat-square&logo=Gmail&logoColor=white" alt="Hire Me"/></a>
+  <a href="https://drive.google.com/file/d/1-11EEao0hYzGJl7pKFRLogCZFy6yAc3e/view?usp=sharing"><img src="https://img.shields.io/badge/-Resume-0A66C2?style=flat-square&logo=Adobe&logoColor=white" alt="Resume"/></a>
+  <a href="https://jawadsher.github.io/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=flat-square&logo=internetexplorer&logoColor=white" alt="Portfolio"/></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/JawadSher/JawadSher?style=flat-square">
+  <img src="https://img.shields.io/github/contributors/JawadSher/JawadSher?style=flat-square">
+  <img src="https://img.shields.io/github/repo-size/JawadSher/JawadSher?style=flat-square">
+  <img src="https://img.shields.io/github/stars/JawadSher/JawadSher?style=flat-square">
+  <img src="https://komarev.com/ghpvc/?username=JawadSher&label=Profile%20views&color=blueviolet&style=flat-square">
+  <img src="https://img.shields.io/github/forks/JawadSher/JawadSher?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=4CAF50&center=true&vCenter=true&width=900&lines=Hi!+I'm+Jawad+Sher;Welcome+to+My+Portfolio;Full+Stack+Developer;Cybersecurity+Enthusiast;CTF+Player;Penetration+Tester" alt="Typing SVG"/>
+  </a>
+</p>
+
+### 👋 About Me
+* 🌱 Experienced in **Full Stack Development**, and **Cyber Security**
+* 🛡️ Solved **300+ labs on TryHackMe** and challenges on **PicoCTF** and other CTF platforms
+* 👯 Open to collaborate with **Developers**, **Programmers**, and **Penetration Testers**
+* 🧠 Strong in **React**, **Next.js**, **Nest.js**, **Node.js**, **GraphQL**, **MongoDB**, and **Redis**
+* ☁️ Experienced with **AWS**, **Docker**, **Vercel**, and **CI/CD automation**
+* 🔐 Skilled in **NextAuth**, **Cloudflare**, **Arcjet**, and **API security**
+* 💡 Passionate about building **secure**, **scalable**, and **modern web applications**
+* 👨‍💻 All projects available at [**GitHub**](https://github.com/JawadSher)
+* 📝 I write on [**Replit**](https://replit.com/@jawadsher04) & [**Medium**](https://medium.com/@jawadsher)
+* 💬 Ask me about **Web Development**, **Cyber Security**, or **Programming**
+* ⚡ Fun fact: **The world is round and flat concurrently**
+
+## 🚀 Signature Projects
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:06B6D4&height=190&section=header&text=JAWAD%20SHER&fontSize=46&fontColor=FFFFFF&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Cybersecurity%20%E2%80%A2%20CTF%20Player&descSize=16&descAlignY=58" alt="Jawad Sher animated header" />
+
+### 📄 [PaperStack Web](https://paper-stack-web.vercel.app) · Past Year Exam Papers Platform for Pakistani Students
+
+*A full-stack platform for Pakistani board students to browse, search, and download past-year exam papers with filtering, PDF preview, and an admin console.*
+
+![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+![TanStack](https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
 </div>
 
-<h3 align="center">Building secure, scalable applications and sharpening offensive security skills.</h3>
+---
 
-<p align="center">
-  <a href="https://github.com/JawadSher"><img src="https://img.shields.io/badge/GitHub-JawadSher-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/jawadsh3r"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://jawadsher.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:jawadsher05@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=850&lines=Full+Stack+Web+Developer;Cybersecurity+%26+Penetration+Testing;CTF+Player+%7C+TryHackMe+%7C+HackTheBox;Next.js+%7C+React+%7C+Node.js+%7C+Cloud;Always+learning.+Always+building." alt="Typing introduction" />
-</p>
+### 📱 [PaperStack](https://github.com/JawadSher/Paper-Stack) · Mobile App for Past Year Exam Papers
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=JawadSher&label=Profile%20Views&color=8B5CF6&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/JawadSher?label=Followers&style=for-the-badge&color=06B6D4" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/JawadSher?affiliations=OWNER&label=Stars&style=for-the-badge&color=F59E0B" alt="Stars" />
-</p>
+*A cross-platform React Native app for Pakistani students to browse, search, and download past-year exam papers on the go, with offline access.*
+
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![NativeWind](https://img.shields.io/badge/NativeWind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+</div>
 
 ---
 
-## 👋 About Me
+<div align="center">
 
-- 🌱 Full-stack developer focused on modern, secure and scalable web applications
-- 🛡️ Hands-on cybersecurity practice with 300+ TryHackMe labs and CTF challenges
-- 🎯 Experienced with **React, Next.js, Node.js, Nest.js, GraphQL, MongoDB and Redis**
-- ☁️ Working with **AWS, Docker, Vercel, CI/CD and cloud-native architecture**
-- 🔐 Interested in API security, authentication, penetration testing and system hardening
-- 🤝 Open to collaboration on development, open-source and security projects
-- ⚡ Fun fact: I enjoy solving problems from both the builder's and the attacker's perspective
+### 🎬 [streamX](https://strmx.fun) · Cloud-Native Video Streaming Platform
 
----
+*A production-grade, full-stack video streaming platform with secure uploads, adaptive playback, creator tools, dashboards, and cloud-native infrastructure.*
 
-## 🚀 Featured Projects
+![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://paper-stack-web.vercel.app">📄 PaperStack Web</a></h3>
-      <p align="center">Past-year exam papers platform for Pakistani students.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://github.com/JawadSher/Paper-Stack">📱 PaperStack Mobile</a></h3>
-      <p align="center">Cross-platform mobile app with offline exam-paper access.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://strmx.fun">🎬 streamX</a></h3>
-      <p align="center">Cloud-native video streaming platform built for real-world scale.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center"><a href="https://chitchaat-two.vercel.app">💬 ChitChaat</a></h3>
-      <p align="center">Real-time chat and video calling application.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/LiveKit-E8005D?style=flat-square&logo=livekit&logoColor=white" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+</div>
 
 ---
 
-## 🧰 Tech Stack
+<div align="center">
+
+### 💬 [ChitChaat](https://chitchaat-two.vercel.app) · Real-Time Chat & Video Calling App
+
+*A modern chat application with real-time messaging, voice/video calling, file sharing, and a responsive UI.*
+
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![LiveKit](https://img.shields.io/badge/LiveKit-E8005D?style=flat-square&logo=livekit&logoColor=white)
+
+</div>
+
+## 💻 Tech Stack & Skills
 
 <details open>
-<summary><b>🎨 Frontend</b></summary>
+<summary><b>🎨 Frontend Development</b></summary>
 <br/>
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>⚙️ Backend & Data</b></summary>
+<summary><b>⚙️ Backend Development</b></summary>
 <br/>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Nest.js](https://img.shields.io/badge/-Nest.js-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>☁️ Cloud, DevOps & Security</b></summary>
+<summary><b>🗄️ Database & Caching</b></summary>
 <br/>
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </details>
 
 <details open>
-<summary><b>🛡️ Cybersecurity Platforms</b></summary>
+<summary><b>☁️ Cloud & DevOps</b></summary>
 <br/>
 
-![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)
-![Hack The Box](https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)
-![PicoCTF](https://img.shields.io/badge/PicoCTF-003865?style=for-the-badge&logo=picoctf&logoColor=white)
-![OverTheWire](https://img.shields.io/badge/OverTheWire-35495E?style=for-the-badge&logo=linux&logoColor=white)
-![PortSwigger](https://img.shields.io/badge/PortSwigger-FF6633?style=for-the-badge&logo=portswigger&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 </details>
 
----
+<details open>
+<summary><b>💻 Programming Languages</b></summary>
+<br/>
+
+![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+</details>
+
+<details open>
+<summary><b>🎯 Cyber Security Platforms</b></summary>
+<br/>
+
+![TryHackMe](https://img.shields.io/badge/-TryHackMe-FF6C37?style=for-the-badge&logo=tryhackme&logoColor=white)
+![Hack The Box](https://img.shields.io/badge/-HackTheBox-00993D?style=for-the-badge&logo=hackthebox&logoColor=white)
+![PicoCTF](https://img.shields.io/badge/-PicoCTF-FF6600?style=for-the-badge&logo=picoctf&logoColor=white)
+![OverTheWire](https://img.shields.io/badge/-OverTheWire-FF4500?style=for-the-badge)
+
+</details>
 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=JawadSher&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="Jawad Sher GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JawadSher&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top languages" />
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=JawadSher&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00d9ff&icon_color=00d9ff&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=JawadSher&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d9ff&text_color=c9d1d9"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=JawadSher&theme=tokyonight&hide_border=true&background=0D1117&stroke=22D3EE&ring=8B5CF6&fire=F59E0B&currStreakLabel=22D3EE" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=JawadSher&theme=tokyonight&hide_border=true&background=0d1117&stroke=00d9ff&ring=00d9ff&fire=ff6b6b&currStreakLabel=00d9ff&sideLabels=c9d1d9&dates=c9d1d9"/>
 </div>
 
 ## 📈 Contribution Graph
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JawadSher&bg_color=0D1117&color=22D3EE&line=8B5CF6&point=F59E0B&area=true&area_color=8B5CF6&hide_border=true" width="100%" alt="Contribution graph" />
-</div>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=JawadSher&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ff6b6b&area=true&area_color=00d9ff&hide_border=true" width="100%"/>
 
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JawadSher&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%" alt="GitHub trophies" />
+<img src="https://github-profile-trophy.vercel.app/?username=JawadSher&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" width="100%"/>
 </div>
 
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake.svg" />
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake-dark.svg" width="100%" />
-  </picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake.svg"/>
+  <img alt="github contribution snake" src="https://raw.githubusercontent.com/JawadSher/JawadSher/output/github-snake-dark.svg" width="100%"/>
+</picture>
 </div>
 
 ## 📦 Profile Summary
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JawadSher&theme=tokyonight" width="100%" alt="Profile details" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JawadSher&theme=tokyonight" alt="Languages by repo" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JawadSher&theme=tokyonight" alt="Most committed language" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JawadSher&theme=tokyonight" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JawadSher&theme=tokyonight&utcOffset=5" alt="Productive time" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JawadSher&theme=tokyonight" width="100%"/>
 </div>
 
----
+<div align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JawadSher&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JawadSher&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JawadSher&theme=tokyonight"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JawadSher&theme=tokyonight&utcOffset=5"/>
+</div>
 
 ## 💬 Let's Connect
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/jawadsh3r"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/JawadSher"><img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://youtube.com/@jawad_sher"><img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="mailto:jawadsher05@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://jawadsher.github.io/"><img src="https://img.shields.io/badge/Portfolio-View-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-</p>
-
 <div align="center">
 
-> *“The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room.”* — Gene Spafford
+**I'm always interested in discussing:**
+**💻 Web Development** • **🔐 Cybersecurity** • **☁️ Cloud Architecture** • **🤖 AI/ML Integration**
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jawadsh3r)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JawadSher)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@jawad_sher)
+[![Discord](https://img.shields.io/badge/Discord-Join_Server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/.mananonymous)
+[![Hire Me](https://img.shields.io/badge/Hire%20Me-Available-green?style=for-the-badge)](mailto:jawadsher05@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Web-blue?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jawadsher.github.io/)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:8B5CF6&height=140&section=footer&text=Thanks%20for%20visiting!&fontSize=30&fontColor=FFFFFF&animation=twinkling" alt="Animated footer" />
+### 📧 Open for opportunities in:
+**Full Stack Development** • **Security Consulting** • **Technical Writing** • **Open Source Collaboration**
+
+### 💭 Developer Wisdom
+
+*"First, solve the problem. Then, write the code."* – John Johnson
+
+*"Security is not a product, but a process."* – Bruce Schneier
+
+**⚡ Fun Fact:** The world is round and flat concurrently 🌍
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=footer&text=Thank%20You%20for%20Visiting!&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=65"/>
+
 </div>
